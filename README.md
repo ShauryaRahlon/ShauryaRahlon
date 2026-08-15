@@ -3,7 +3,7 @@
 # Hi! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"> Nice to Meet You.:blush:
 # ✏️ About Me:
 
-I’m an active competitive coder and a full-stack developer, I am someone who has a deep interest in solving problems be it on leetcode or creating a platform for it, If i see a problem that interests me it becomes really hard for me to go to sleep until that is solved.
+I’m an active competitive coder and a full-stack developer currently interning at Moveinsync, Bangalore. I am someone who has a deep interest in solving problems be it on leetcode or creating a platform for it, If i see a problem that interests me it becomes really hard for me to go to sleep until that is solved.
 
 I love participating in contests and pulling all nighters before a massive showdown at any hackathon.
 ## 🌐 Socials:
