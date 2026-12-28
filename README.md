@@ -4,7 +4,7 @@
 
 # ✏️ About Me:
 
-I’m an active competitive coder and a full-stack developer currently interning at MoveInSync, Bangalore. I am someone who has a deep interest in solving problems be it on LeetCode or creating a platform for it—if I see a problem that interests me, it becomes really hard for me to go to sleep until that is solved.
+I’m an active competitive coder and a full-stack developer currently interning at Zomato before that I was working at MoveInSync, Bangalore as a software developer. I am someone who has a deep interest in solving problems be it on LeetCode or creating a platform for it—if I see a problem that interests me, it becomes really hard for me to go to sleep until that is solved.
 
 I love participating in contests and pulling all-nighters before a massive showdown at any hackathon.
 
