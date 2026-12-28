@@ -1,104 +1,79 @@
-<p align="left"><img width="15%" src="https://github.com/alansmathew/alansmathew/raw/master/lang.gif" alt="lang image here" /></p>
+<div align="center">
 
-# Hi! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"> Nice to Meet You. :blush:
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:161616,100:4A4034&height=300&text=Hi,%20I'm%20Shaurya&fontSize=90&fontColor=EDE6DA&fontAlignY=38&desc=SDE%20Intern%20%40%20Zomato&descSize=26&descAlignY=60&animation=fadeIn" alt="Hi, I'm Shaurya, SDE Intern at Zomato" />
 
-# ✏️ About Me:
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=B08D57&center=true&vCenter=true&width=600&height=45&lines=Competitive+coder;Full-stack+developer;I+can't+sleep+until+it's+solved;Building+at+hackathons" alt="Competitive coder and full-stack developer" />
 
-I’m an active competitive coder and a full-stack developer currently interning at Zomato before that I was working at MoveInSync, Bangalore as a software developer. I am someone who has a deep interest in solving problems be it on LeetCode or creating a platform for it—if I see a problem that interests me, it becomes really hard for me to go to sleep until that is solved.
+<a href="https://www.linkedin.com/in/shaurya-rahlon-326b6a262/"><img src="https://img.shields.io/badge/LinkedIn-161616?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:shauryarahlon.10@gmail.com"><img src="https://img.shields.io/badge/Gmail-161616?style=for-the-badge&logo=gmail&logoColor=B08D57" alt="Gmail" /></a>
+<a href="https://instagram.com/sh4urya.r"><img src="https://img.shields.io/badge/Instagram-161616?style=for-the-badge&logo=instagram&logoColor=B08D57" alt="Instagram" /></a>
 
-I love participating in contests and pulling all-nighters before a massive showdown at any hackathon.
+</div>
 
-## 🌐 Socials:
+## ✏️ About Me
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sh4urya.r)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaurya-rahlon-326b6a262/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:shauryarahlon.10@gmail.com)
+<img align="right" width="180" src="https://github.com/alansmathew/alansmathew/raw/master/lang.gif" alt="Coding animation" />
 
-## 🏆 CP & DSA:
+I'm an active competitive coder and full-stack developer, currently an SDE intern at **Zomato** and previously at **MoveInSync**.
 
-[![Codeforces](https://img.shields.io/badge/Codeforces-%234CC61E.svg?logo=Codeforces&logoColor=white)](https://codeforces.com/profile/Shaurya003)
-[![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?logo=LeetCode&logoColor=white)](https://leetcode.com/u/staezr-32/)
-[![CodeChef](https://img.shields.io/badge/CodeChef-%23A52A2A.svg?logo=CodeChef&logoColor=white)](https://www.codechef.com/users/shawn710)
+I love solving problems, whether that's on LeetCode or by building a platform for it. If a problem interests me, it's really hard to go to sleep until it's solved.
 
-# 💻 Tech Stack:
+I also compete in coding contests and build at hackathons.
 
-**Languages**
+<br clear="right" />
 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
+## 🏆 Competitive Programming
 
-**Frameworks & Libraries**
+<div align="center">
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Gin](https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=go&logoColor=white)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black)
+<a href="https://codeforces.com/profile/Shaurya003"><img src="https://img.shields.io/badge/Codeforces-161616?style=for-the-badge&logo=codeforces&logoColor=B08D57" alt="Codeforces" /></a>
+<a href="https://leetcode.com/u/staezr-32/"><img src="https://img.shields.io/badge/LeetCode-161616?style=for-the-badge&logo=leetcode&logoColor=B08D57" alt="LeetCode" /></a>
+<a href="https://www.codechef.com/users/shawn710"><img src="https://img.shields.io/badge/CodeChef-161616?style=for-the-badge&logo=codechef&logoColor=B08D57" alt="CodeChef" /></a>
 
-**Databases, Caching & Messaging**
+<img src="https://leetcard.jacoblin.cool/staezr-32?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode stats" />
 
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
-![Amazon Redshift](https://img.shields.io/badge/Amazon_Redshift-8C4FFF?style=for-the-badge&logo=amazon-aws&logoColor=white)
+</div>
 
-**Cloud & DevOps**
+## 💻 Tech Stack
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=%2300C7B7)
+<table align="center">
+<tr>
+<td><b>Languages</b></td>
+<td><img src="https://img.shields.io/badge/C%2B%2B-161616?style=flat-square&logo=cplusplus&logoColor=B08D57" alt="C++" /> <img src="https://img.shields.io/badge/Java-161616?style=flat-square&logo=openjdk&logoColor=B08D57" alt="Java" /> <img src="https://img.shields.io/badge/Go-161616?style=flat-square&logo=go&logoColor=B08D57" alt="Go" /> <img src="https://img.shields.io/badge/Python-161616?style=flat-square&logo=python&logoColor=B08D57" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-161616?style=flat-square&logo=typescript&logoColor=B08D57" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-161616?style=flat-square&logo=javascript&logoColor=B08D57" alt="JavaScript" /> <img src="https://img.shields.io/badge/HTML5-161616?style=flat-square&logo=html5&logoColor=B08D57" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-161616?style=flat-square&logo=css&logoColor=B08D57" alt="CSS3" /> <img src="https://img.shields.io/badge/PHP-161616?style=flat-square&logo=php&logoColor=B08D57" alt="PHP" /> <img src="https://img.shields.io/badge/Markdown-161616?style=flat-square&logo=markdown&logoColor=B08D57" alt="Markdown" /></td>
+</tr>
+<tr>
+<td><b>Frameworks</b></td>
+<td><img src="https://img.shields.io/badge/Spring_Boot-161616?style=flat-square&logo=springboot&logoColor=B08D57" alt="Spring Boot" /> <img src="https://img.shields.io/badge/Next.js-161616?style=flat-square&logo=nextdotjs&logoColor=B08D57" alt="Next.js" /> <img src="https://img.shields.io/badge/React-161616?style=flat-square&logo=react&logoColor=B08D57" alt="React" /> <img src="https://img.shields.io/badge/React_Native-161616?style=flat-square&logo=react&logoColor=B08D57" alt="React Native" /> <img src="https://img.shields.io/badge/Node.js-161616?style=flat-square&logo=nodedotjs&logoColor=B08D57" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-161616?style=flat-square&logo=express&logoColor=B08D57" alt="Express" /> <img src="https://img.shields.io/badge/FastAPI-161616?style=flat-square&logo=fastapi&logoColor=B08D57" alt="FastAPI" /> <img src="https://img.shields.io/badge/Gin-161616?style=flat-square&logo=gin&logoColor=B08D57" alt="Gin" /> <img src="https://img.shields.io/badge/Redux-161616?style=flat-square&logo=redux&logoColor=B08D57" alt="Redux" /> <img src="https://img.shields.io/badge/Tailwind-161616?style=flat-square&logo=tailwindcss&logoColor=B08D57" alt="Tailwind" /> <img src="https://img.shields.io/badge/EJS-161616?style=flat-square&logo=ejs&logoColor=B08D57" alt="EJS" /></td>
+</tr>
+<tr>
+<td><b>Data &amp; Messaging</b></td>
+<td><img src="https://img.shields.io/badge/PostgreSQL-161616?style=flat-square&logo=postgresql&logoColor=B08D57" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MongoDB-161616?style=flat-square&logo=mongodb&logoColor=B08D57" alt="MongoDB" /> <img src="https://img.shields.io/badge/MySQL-161616?style=flat-square&logo=mysql&logoColor=B08D57" alt="MySQL" /> <img src="https://img.shields.io/badge/Redis-161616?style=flat-square&logo=redis&logoColor=B08D57" alt="Redis" /> <img src="https://img.shields.io/badge/Kafka-161616?style=flat-square&logo=apachekafka&logoColor=B08D57" alt="Kafka" /> <img src="https://img.shields.io/badge/Redshift-161616?style=flat-square" alt="Redshift" /></td>
+</tr>
+<tr>
+<td><b>Cloud &amp; DevOps</b></td>
+<td><img src="https://img.shields.io/badge/AWS-161616?style=flat-square" alt="AWS" /> <img src="https://img.shields.io/badge/Google_Cloud-161616?style=flat-square&logo=googlecloud&logoColor=B08D57" alt="Google Cloud" /> <img src="https://img.shields.io/badge/Docker-161616?style=flat-square&logo=docker&logoColor=B08D57" alt="Docker" /> <img src="https://img.shields.io/badge/Firebase-161616?style=flat-square&logo=firebase&logoColor=B08D57" alt="Firebase" /> <img src="https://img.shields.io/badge/Vercel-161616?style=flat-square&logo=vercel&logoColor=B08D57" alt="Vercel" /> <img src="https://img.shields.io/badge/Netlify-161616?style=flat-square&logo=netlify&logoColor=B08D57" alt="Netlify" /></td>
+</tr>
+<tr>
+<td><b>AI &amp; Tools</b></td>
+<td><img src="https://img.shields.io/badge/LangChain-161616?style=flat-square&logo=langchain&logoColor=B08D57" alt="LangChain" /> <img src="https://img.shields.io/badge/LangGraph-161616?style=flat-square&logo=langgraph&logoColor=B08D57" alt="LangGraph" /> <img src="https://img.shields.io/badge/Postman-161616?style=flat-square&logo=postman&logoColor=B08D57" alt="Postman" /> <img src="https://img.shields.io/badge/Notion-161616?style=flat-square&logo=notion&logoColor=B08D57" alt="Notion" /> <img src="https://img.shields.io/badge/Photoshop-161616?style=flat-square" alt="Photoshop" /> <img src="https://img.shields.io/badge/Lightroom-161616?style=flat-square" alt="Lightroom" /></td>
+</tr>
+</table>
 
-**AI & Tools**
+## 📊 Stats
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white)
+<div align="center">
 
-# 📊 Stats:
+<code>$ ./system_status.sh</code>
 
-<details open>
-  <summary><code>$ ./system_status.sh</code></summary>
-  <br>
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=ShauryaRahlon&theme=radical&show_icons=true&hide_border=true&count_private=true" alt="" />
-    <img src="https://leetcard.jacoblin.cool/staezr-32?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="ShauryaRahlon's LeetCode Stats" />
-  </p>
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShauryaRahlon&theme=radical&show_icons=true&hide_border=true&layout=compact" alt="" />
-    <br/>
-    <img src="https://github-contributor-stats.vercel.app/api?username=ShauryaRahlon&limit=3&theme=dracula&combine_all_yearly_contributions=true" alt="" />
-  </p>
-</details>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=ShauryaRahlon&show_icons=true&bg_color=161616&title_color=B08D57&text_color=EDE6DA&icon_color=B08D57&hide_border=true" alt="" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShauryaRahlon&layout=compact&bg_color=161616&title_color=B08D57&text_color=EDE6DA&icon_color=B08D57&hide_border=true" alt="" />
 
----
+<img src="https://github-contributor-stats.vercel.app/api?username=ShauryaRahlon&limit=3&theme=dark&hide_border=true&combine_all_yearly_contributions=true" alt="" />
 
-[![Shaurya's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ShauryaRahlon&bg_color=000000&color=ffffff&line=e51fff&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ShauryaRahlon&bg_color=161616&color=EDE6DA&line=B08D57&point=EDE6DA&area=true&hide_border=true" alt="" />
 
-[![](https://visitcount.itsvg.in/api?id=ShauryaRahlon&icon=0&color=0)](https://visitcount.itsvg.in)
-![](https://komarev.com/ghpvc/?username=ShauryaRahlon)
+<img src="https://komarev.com/ghpvc/?username=ShauryaRahlon&color=B08D57&style=for-the-badge" alt="Profile views" />
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg" alt="Github Stats" />
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:161616,100:4A4034&height=120&section=footer" alt="" />
+
+</div>
